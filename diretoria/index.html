@@ -61,7 +61,7 @@ atendimento:{
   {h:'Identificação',qs:[
    {id:'nome',t:'text',q:'Nome',opt:1}]},
   {h:'Rotina',qs:[
-   {id:'rotina',t:'chips',req:1,q:'Como a sua rotina mudou desde a entrada da Persint na operação?',o:['Melhorou muito','Melhorou','Não mudou','Piorou']},
+   {id:'rotina',t:'chips',req:1,q:'Como a sua rotina mudou desde a entrada da Persint na operação?',o:['Piorou','Não mudou','Melhorou','Melhorou muito']},
    {id:'tempo',t:'chips',q:'Quanto tempo por dia deixou de ser gasto com atendimento repetitivo?',o:['Nenhum','Até 30 min','30 min a 1 h','1 a 2 h','Mais de 2 h']},
    {id:'rotina_txt',t:'area',q:'Qual foi a principal mudança no seu dia a dia?',opt:1}]},
   {h:'Agente Persint',qs:[
@@ -100,7 +100,7 @@ diretoria:{
    {id:'nome',t:'text',q:'Nome',opt:1},
    {id:'funcao',t:'chips',q:'Função',req:1,o:['Sócio(a) / Fundador(a)','Diretoria','Gestão de operações','Outra']}]},
   {h:'Resultado',qs:[
-   {id:'objetivos',t:'chips',req:1,q:'Em relação aos objetivos definidos no início do projeto, o resultado:',o:['Superou','Atingiu','Atingiu parcialmente','Não atingiu']},
+   {id:'objetivos',t:'chips',req:1,q:'Em relação aos objetivos definidos no início do projeto, o resultado:',o:['Não atingiu','Atingiu parcialmente','Atingiu','Superou']},
    {id:'ganhos',t:'chips',multi:1,q:'Quais ganhos foram percebidos na operação?',hint:'Selecione todos os que se aplicam',o:['Redução de carga da equipe','Atendimento 24 horas','Menor tempo de resposta','Menos erros operacionais','Escala sem novas contratações','Visibilidade da operação','Melhor experiência do cliente','Tempo da diretoria liberado','Nenhum ganho claro até aqui']},
    {id:'indicador',t:'area',q:'Qual indicador deve medir o sucesso da parceria daqui em diante?',opt:1}]},
   {h:'Tecnologia',qs:[
@@ -119,7 +119,7 @@ diretoria:{
    Object.assign({id:'nps',q:'Em uma escala de 0 a 10, qual a probabilidade de você recomendar a Persint para cuidar da jornada do cliente em outra empresa?',req:1},SC10),
    {id:'indicacao',t:'text',q:'Conhece alguma empresa que, assim como a Beskow, acredita que atender bem é parte do produto?',hint:'Se alguém vier à mente, deixe o nome da empresa e a melhor forma de contato.',opt:1}]},
   {h:'Próximos passos',qs:[
-   {id:'continuidade',t:'chips',req:1,q:'Intenção de continuidade da parceria:',o:['Certamente continuar','Provavelmente continuar','Em avaliação','Provavelmente não continuar']},
+   {id:'continuidade',t:'chips',req:1,q:'Intenção de continuidade da parceria:',o:['Provavelmente não continuar','Em avaliação','Provavelmente continuar','Certamente continuar']},
    {id:'prioridades',t:'chips',multi:1,q:'Quais frentes devem ser prioridade na continuidade?',hint:'Selecione as principais',o:['Venda pelo WhatsApp','Troca de endereço automática','Recompra e reativação de clientes','Relatório mensal de resultado','Novas integrações','Expansão para outras empresas do grupo','Maior autonomia do agente']},
    {id:'indispensavel',t:'area',q:'O que a Persint precisa entregar para se tornar indispensável à Beskow?',opt:1}]}
  ]}
